@@ -1,5 +1,7 @@
 # 🕹️ Retro Arcade Collection
 
+> 🇬🇧 **In short:** nine classic arcade games in Python and Pygame-CE, with a synthwave launcher, chiptune audio generated in code and an unbeatable Tic Tac Toe AI. Covered by 144 automated tests.
+
 > Nove minigiochi arcade classici in Python + Pygame-CE, con un launcher synthwave, audio chiptune sintetizzato in tempo reale e zero file di risorse obbligatori.
 
 ![Retro Arcade Collection - 9 minigiochi arcade in Python](assets/retro_arcade_collection.png)
